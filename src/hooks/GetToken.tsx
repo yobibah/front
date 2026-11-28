@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 export default  function useToken() {
 
-  const [token,setToken]=useState(null)
+  const [token,setToken]=useState<string | null>(null)
   const [loading, setLoading]= useState(true)
 
 
